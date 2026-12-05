@@ -66,3 +66,14 @@ setup.bat                      One-time setup for Windows
 - Edit an existing problem
 - Reminders for unfinished action steps
 - Export a solved problem as a summary
+
+## Live Demo
+https://popomompe.github.io/problem-solver-coach/
+
+## Screenshots
+<img width="1920" height="1080" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/c2b38d3c-770f-4c95-85e4-0b555d3fba58" />
+<img width="1920" height="1080" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/9a4ea299-a592-4928-8f41-32df10886cd9" />
+<img width="1920" height="1080" alt="Screenshot (197)" src="https://github.com/user-attachments/assets/ad1a79fc-5434-4c02-9b18-3018f707cfb1" />
+
+
+
